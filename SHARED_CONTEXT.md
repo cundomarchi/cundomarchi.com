@@ -168,3 +168,8 @@ Ajuste solicitado: espacio inseparable en «Cundo Marchi» del texto inicial, in
 - Pulpo con contain/zoom 1.15; Malmö contain/zoom 2.3, origen 50% 60%. Tortuga conserva punto medio 1.5 y origen 50% 80%, ahora tercera.
 - Corrección adicional de Tay pedida por Facundo: zoom 2.05, origen y posición 50% 70%; rostro completo y margen sobre el cabello. Validado en fixture visual con CSS real a 1280×720, captura /tmp/cundo-tay-preview.png. El carrusel automático dificultó capturar Tay estable; no confundir fixture con prueba completa de navegación.
 - CSS v191 y script v152 en Home EN/ES. node --check script.js y git diff --check pasan. Cambios locales, sin commit ni publicación; pendiente revisar móvil y publicar con GitHub Desktop.
+
+## Retiro de frase de respuesta — 2026-11-29
+- Retirada la frase “I usually reply within 24–48 hours” y equivalentes ES/FR/IT del texto de contacto en Home y Murals; se conserva ubicación/disponibilidad. translations.js v2 en páginas afectadas. No se modificó el cronograma independiente de próximos pasos ni emails.
+- Git al iniciar esta edición muestra main y origin/main sincronizados en 60356ff: los cambios del preview ya figuran en la referencia remota local, después del intento fallido de push de Codex. No se atribuye ese push a Codex ni se confirma despliegue web.
+- Edición de frase validada con node --check translations.js y git diff --check. Acceso UI a GitHub Desktop bloqueado por revisión automática debido al límite de uso; queda pendiente commit/push de esta edición.
