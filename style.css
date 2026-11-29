@@ -726,13 +726,13 @@ footer h2 { font-family: var(--display); font-size: clamp(28px,5vw,46px); text-t
 .carousel-slide img.carousel-main[data-key="dinamarca_hostel"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.14); }
 .carousel-slide img.carousel-main[data-key="down_ocean_6"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); background:#000; }
 .carousel-slide img.carousel-main[data-key="el_eternauta"] { object-fit: contain; object-position: 50% 58%; transform-origin: 50% 58%; transform: scale(1.74); }
-.carousel-slide img.carousel-main[data-key="flower_octopus"] { object-fit: contain; object-position: 50% 54%; transform-origin: 50% 54%; transform: scale(2.9); }
+.carousel-slide img.carousel-main[data-key="flower_octopus"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.15); }
 .carousel-slide img.carousel-main[data-key="fusion_of_life"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
 .carousel-slide img.carousel-main[data-key="inac_hospitality"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.03); }
 .carousel-slide img.carousel-main[data-key="kangaroo"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.08); }
 .carousel-slide img.carousel-main[data-key="king_of_kings"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
 .carousel-slide img.carousel-main[data-key="laos_california"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
-.carousel-slide img.carousel-main[data-key="meeting_of_styles_after"] { object-fit: contain; object-position: 50% 64%; transform-origin: 50% 64%; transform: scale(3); }
+.carousel-slide img.carousel-main[data-key="meeting_of_styles_after"] { object-fit: contain; object-position: 50% 60%; transform-origin: 50% 60%; transform: scale(2.3); }
 .carousel-slide img.carousel-main[data-key="nino_interior"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.78); }
 .carousel-slide img.carousel-main[data-key="ocean_heart"] { object-fit: contain; object-position: 0% 67%; transform-origin: 0% 67%; transform: scale(1.4); }
 .carousel-slide img.carousel-main[data-key="parma_medusa"] { object-fit: contain; object-position: 50% 70%; transform-origin: 50% 70%; transform: scale(1.45); }
@@ -874,14 +874,14 @@ body:not(.edit-mode) .mural-photo img.card-main[data-key="tay"] { object-fit: co
 .carousel-slide img.carousel-main[data-key="down_ocean_6"] { object-fit: contain; object-position: 50% 80%; transform-origin: 50% 80%; transform: scale(1.5); }
 .carousel-slide:has(img.carousel-main[data-key="down_ocean_6"]) img.carousel-blur { display: none; }
 .carousel-slide img.carousel-main[data-key="el_eternauta"] { object-fit: contain; object-position: 50% 58%; transform-origin: 50% 58%; transform: scale(1.74); }
-.carousel-slide img.carousel-main[data-key="flower_octopus"] { object-fit: cover; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
+.carousel-slide img.carousel-main[data-key="flower_octopus"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.15); }
 .carousel-slide:has(img.carousel-main[data-key="flower_octopus"]) img.carousel-blur { display: none; }
 .carousel-slide img.carousel-main[data-key="fusion_of_life"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
 .carousel-slide img.carousel-main[data-key="inac_hospitality"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.03); }
 .carousel-slide img.carousel-main[data-key="kangaroo"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.08); }
 .carousel-slide img.carousel-main[data-key="king_of_kings"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
 .carousel-slide img.carousel-main[data-key="laos_california"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
-.carousel-slide img.carousel-main[data-key="meeting_of_styles_after"] { object-fit: contain; object-position: 50% 64%; transform-origin: 50% 64%; transform: scale(3); }
+.carousel-slide img.carousel-main[data-key="meeting_of_styles_after"] { object-fit: contain; object-position: 50% 60%; transform-origin: 50% 60%; transform: scale(2.3); }
 .carousel-slide img.carousel-main[data-key="nino_interior"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1.78); }
 .carousel-slide img.carousel-main[data-key="ocean_heart"] { object-fit: contain; object-position: 0% 67%; transform-origin: 0% 67%; transform: scale(1.4); }
 .carousel-slide img.carousel-main[data-key="parma_medusa"] { object-fit: contain; object-position: 50% 70%; transform-origin: 50% 70%; transform: scale(1.45); }
@@ -1075,3 +1075,5 @@ body:not(.edit-mode) .mural-photo img.card-main[data-key="tay"] { object-fit: co
 #page-home > .hero,
 #page-home > .brands-home,
 #page-home > .about { display:none; }
+
+.carousel-slide img.carousel-main[data-key="tay"] { object-fit: contain; object-position: 50% 70%; transform-origin: 50% 70%; transform: scale(2.05); }

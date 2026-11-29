@@ -994,7 +994,8 @@ function showPage(id, fromHistory) {
 // ---- carousel ----
 let slideIdx = 0;
 // Curated entry preview; full projects remain available in the portfolio.
-const carouselEditorialExcluded = new Set(['el_nino', 'parma_medusa', 'viking_malmo']);
+const CAROUSEL_SELECTION = ['tay', 'flower_octopus', 'down_ocean', 'bullshit_turin', 'zeus_athens', 'meeting_of_styles', 'ocean_heart', 'the_eyes', 'fusion_of_life', 'laos_california', 'you_see', 'tlaloc'];
+const carouselEditorialExcluded = new Set(['el_nino', 'parma_medusa', 'viking_malmo', 'king_of_kings', 'city_of_fury', 'el_eternauta', 'circle_of_nature', 'the_seesaw', 'bear_virreyes', 'bailarina', 'dinamarca_hostel', 'kangaroo', 'nino_interior', 'inac_hospitality']);
 let carouselExcluded = {};
 function muralCoverImage(id) {
   const m = MURALS[id];
@@ -1003,8 +1004,7 @@ function muralCoverImage(id) {
   return first.type === 'compare' ? { src: first.after, key: first.afterKey } : { src: first.src, key: first.key };
 }
 function carouselMuralIds() {
-  const order = (typeof muralOrder !== 'undefined' && muralOrder.length) ? muralOrder : MURAL_ORDER;
-  return order.filter(id => MURALS[id] && !carouselEditorialExcluded.has(id) && !carouselExcluded[id]);
+  return CAROUSEL_SELECTION.filter(id => MURALS[id] && !carouselExcluded[id]);
 }
 function buildCarousel() {
   const track = document.getElementById('carousel');

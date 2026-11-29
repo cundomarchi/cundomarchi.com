@@ -162,3 +162,9 @@ Ajuste solicitado: espacio inseparable en «Cundo Marchi» del texto inicial, in
 - Live Painting EN/ES sigue indexable y en sitemap pese a servicio pausado. Proponer noindex/retiro de sitemap conservando URL si el servicio continúa suspendido. /en necesita alias hacia / para enlaces antiguos.
 - Rendimiento: HTML Home ~288 KiB, script.js ~129 KiB, CSS ~95 KiB sin comprimir. Es inventario, no medición de LCP/INP/CLS. Intento de viewport móvil no cambió innerWidth de la pestaña (seguía 1280); se restableció override. Revisión móvil no validada, requiere herramienta/viewport que funcione. No declarar auditoría de rendimiento aprobada.
 - No se modificó código de producto ni configuración GA/Search Console en esta ampliación. Solo documentación. Próxima secuencia propuesta: fiabilidad de consultas → /en → servicio pausado → páginas pendientes y rendimiento móvil. Control: solicitud aceptada por correo del artista antes de generate_lead y comprobar recepción real; revisar indexación después del rastreo.
+
+## Curación y encuadres del preview — 2026-11-29 (Codex)
+- Carrusel reducido a 12 obras, conservando portfolio completo. Inicio: Tay → Flower Octopus → Down the Ocean → Bull Balls → Herakles → Malmö; siguen Ocean Heart, The Eyes, Fusion of Life, Laos & California, You Are What You See y Tlaloc.
+- Pulpo con contain/zoom 1.15; Malmö contain/zoom 2.3, origen 50% 60%. Tortuga conserva punto medio 1.5 y origen 50% 80%, ahora tercera.
+- Corrección adicional de Tay pedida por Facundo: zoom 2.05, origen y posición 50% 70%; rostro completo y margen sobre el cabello. Validado en fixture visual con CSS real a 1280×720, captura /tmp/cundo-tay-preview.png. El carrusel automático dificultó capturar Tay estable; no confundir fixture con prueba completa de navegación.
+- CSS v191 y script v152 en Home EN/ES. node --check script.js y git diff --check pasan. Cambios locales, sin commit ni publicación; pendiente revisar móvil y publicar con GitHub Desktop.
