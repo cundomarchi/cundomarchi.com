@@ -173,3 +173,20 @@ Ajuste solicitado: espacio inseparable en «Cundo Marchi» del texto inicial, in
 - Retirada la frase “I usually reply within 24–48 hours” y equivalentes ES/FR/IT del texto de contacto en Home y Murals; se conserva ubicación/disponibilidad. translations.js v2 en páginas afectadas. No se modificó el cronograma independiente de próximos pasos ni emails.
 - Git al iniciar esta edición muestra main y origin/main sincronizados en 60356ff: los cambios del preview ya figuran en la referencia remota local, después del intento fallido de push de Codex. No se atribuye ese push a Codex ni se confirma despliegue web.
 - Edición de frase validada con node --check translations.js y git diff --check. Acceso UI a GitHub Desktop bloqueado por revisión automática debido al límite de uso; queda pendiente commit/push de esta edición.
+
+## Sharky — auditoría de Marketplace y borradores, 2026-12-21
+
+- Git comprobado antes de continuar: `main` limpio y sincronizado con `origin/main`; no se modificó código del sitio.
+- Facebook Marketplace muestra dos publicaciones de murales vigentes/visibles: **Custom Wall Murals – Artist for Hire (Homes / Shops / Cafés)** (A$1.234, Disponible, Gold Coast, publicada hace aproximadamente un año, 0 clics) y **Mural Artist – Wall Art – Custom Murals** (A$1.234, Activo, publicada el 15/11/2025, 0 clics). El precio A$1.234 parece un valor de placeholder y no debe reutilizarse sin decisión comercial.
+- Gumtree tiene un formulario de borrador abierto (`categoryId=20039`): título `Custom Art Work`, categoría Art Antiques / Art & Collectables, 0/10 fotos, descripción vacía, precio vacío, pickup only, ubicación Southport QLD 4215 y teléfono visible. No se editó ni se publicó.
+- Diagnóstico: las publicaciones actuales no están generando señal (0 clics) y mezclan títulos/posicionamiento generales. La siguiente prueba recomendada es un solo mensaje de servicio, adaptado por zona (Noosa y Sunshine Coast), con precio sujeto a presupuesto y CTA al formulario web.
+- Pendiente: revisar y aprobar los tres borradores de copy antes de escribirlos en plataformas; definir si se usa un precio mínimo visible o `Contact for quote`; seleccionar fotos reales y decidir si se archivan/reemplazan las publicaciones antiguas.
+
+## Sharky — paquete local de Gumtree, 2026-12-21
+
+- Se trabajó exclusivamente con archivos locales y chat; no se abrió navegador ni se editó/publicó ninguna plataforma externa.
+- Se revisaron visualmente las nueve fotos locales del gimnasio. Se creó `marketing/sharky/gumtree-assets-2026-12-21/selected-for-gumtree/` con cinco copias ordenadas: vista general, dos paredes amplias con escala, una pared/contexto y una pared de ladrillo más limpia.
+- Se dejó fuera de la carga inicial la toma borrosa `IMG_4638.JPG` y los acercamientos/tomas de medición `IMG_4633.JPG`, `IMG_4636.JPG` y `IMG_4640.JPG`; los originales siguen preservados en la carpeta raíz.
+- Se creó `marketing/sharky/gumtree-assets-2026-12-21/GUMTREE-DRAFT.md` con título aprobado como borrador, descripción en inglés, CTA, respuesta para “How much?”, criterio de precio y checklist de publicación manual.
+- Recomendación comercial: usar `Contact for quote`/`Price on application` si Gumtree lo permite; no reutilizar A$1.234 porque es un placeholder no aprobado. Si la plataforma obliga a ingresar una cifra, Facundo debe definir el mínimo antes de publicar.
+- Control propuesto: revisar a los 7 días vistas, mensajes y consultas calificadas; no atribuir éxito sólo por publicar.
