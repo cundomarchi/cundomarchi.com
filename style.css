@@ -790,7 +790,7 @@ footer h2 { font-family: var(--display); font-size: clamp(28px,5vw,46px); text-t
 }
 
 /* === encuadres calculados por build-crops.py, no editar a mano === */
-.mural-photo img.card-main[data-key="bailarina"] { object-fit: contain; object-position: 50% 50%; transform-origin: 50% 50%; transform: scale(1); }
+.mural-photo img.card-main[data-key="bailarina"] { object-fit: cover; object-position: 50% 35%; transform-origin: 50% 35%; transform: scale(1); }
 .mural-card:hover .mural-photo img.card-main[data-key="bailarina"] { transform: scale(1.06); }
 .mural-photo img.card-main[data-key="bear_virreyes"] { object-fit: cover; object-position: 50% 67%; transform-origin: 50% 67%; transform: scale(1); }
 .mural-card:hover .mural-photo img.card-main[data-key="bear_virreyes"] { transform: scale(1.06); }

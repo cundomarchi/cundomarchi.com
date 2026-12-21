@@ -190,3 +190,7 @@ Ajuste solicitado: espacio inseparable en «Cundo Marchi» del texto inicial, in
 - Se creó `marketing/sharky/gumtree-assets-2026-12-21/GUMTREE-DRAFT.md` con título aprobado como borrador, descripción en inglés, CTA, respuesta para “How much?”, criterio de precio y checklist de publicación manual.
 - Recomendación comercial: usar `Contact for quote`/`Price on application` si Gumtree lo permite; no reutilizar A$1.234 porque es un placeholder no aprobado. Si la plataforma obliga a ingresar una cifra, Facundo debe definir el mínimo antes de publicar.
 - Control propuesto: revisar a los 7 días vistas, mensajes y consultas calificadas; no atribuir éxito sólo por publicar.
+
+## Portada Ballerina — 2026-12-22
+- Git limpio al iniciar. Ajustada únicamente la portada de tarjeta en portfolio / See the work: object-fit cover, posición y origen 50% 35%, zoom 1, hover 1.06. El recorte horizontal prioriza brazo, cabeza y tutú y elimina franjas negras laterales; foto original y galería conservadas.
+- crops.json sincronizado; Home EN/ES cargan CSS v192. Verificación visual en tarjeta de prueba con estilos reales (600×450), captura /tmp/ballerina-portada.png; git diff --check correcto. Sin commit ni push.
