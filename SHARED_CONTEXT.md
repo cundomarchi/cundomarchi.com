@@ -194,3 +194,7 @@ Ajuste solicitado: espacio inseparable en «Cundo Marchi» del texto inicial, in
 ## Portada Ballerina — 2026-12-22
 - Git limpio al iniciar. Ajustada únicamente la portada de tarjeta en portfolio / See the work: object-fit cover, posición y origen 50% 35%, zoom 1, hover 1.06. El recorte horizontal prioriza brazo, cabeza y tutú y elimina franjas negras laterales; foto original y galería conservadas.
 - crops.json sincronizado; Home EN/ES cargan CSS v192. Verificación visual en tarjeta de prueba con estilos reales (600×450), captura /tmp/ballerina-portada.png; git diff --check correcto. Sin commit ni push.
+
+### Encuadre elegido por Facundo en preview interactivo — 2026-12-22
+- Aprobó “ahí está” con estado: Ballerina, contain, zoom 1.78, x 50%, y 46%. Aplicado exactamente a tarjeta de portfolio, sustituyendo cover/35%. Hover proporcional 1.8868; carrusel y galería intactos. Esta selección tiene prioridad sobre la propuesta anterior de llenar todo el ancho.
+- crops.json y CSS sincronizados, Home EN/ES CSS v193. git diff --check y parseo JSON correctos. Cambio local, pendiente publicación.
