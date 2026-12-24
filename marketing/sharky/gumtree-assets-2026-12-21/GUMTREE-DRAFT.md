@@ -8,9 +8,45 @@ El borrador anterior (`Custom Art Work`) era demasiado genérico y no tenía fot
 
 ## Campos para cargar
 
-### Título
+### Aviso 1: Gold Coast
 
-**Custom Wall Murals & Painted Artwork — Gold Coast to Sunshine Coast**
+**Título:** Custom Wall Murals and Painted Artwork in Gold Coast
+
+**Ubicación:** Gold Coast
+
+**Descripción:**
+
+Looking for a wall that feels like part of your space, not just another blank surface?
+
+Cundo Marchi creates custom, hand painted murals and artwork for homes, patios and garages, as well as cafés, restaurants, bars, shops, hotels, offices, gyms, public walls and community spaces across the Gold Coast.
+
+Every project is developed around your space, story and audience. The final quote depends on wall size, surface, design detail, preparation, access and location.
+
+To discuss your wall, please send your suburb or project location, approximate wall dimensions, a clear photo of the wall and the idea, style or feeling you want to create.
+
+Portfolio: https://www.cundomarchi.com/
+
+Message through Gumtree to start the conversation and receive a tailored quote.
+
+### Aviso 2: Sunshine Coast
+
+**Título:** Custom Wall Murals and Painted Artwork in Sunshine Coast
+
+**Ubicación:** Sunshine Coast
+
+**Descripción:**
+
+Looking for a wall that feels like part of your space, not just another blank surface?
+
+Cundo Marchi creates custom, hand painted murals and artwork for homes, patios and garages, as well as cafés, restaurants, bars, shops, hotels, offices, gyms, public walls and community spaces across the Sunshine Coast and Noosa.
+
+Every project is developed around your space, story and audience. The final quote depends on wall size, surface, design detail, preparation, access and location.
+
+To discuss your wall, please send your suburb or project location, approximate wall dimensions, a clear photo of the wall and the idea, style or feeling you want to create.
+
+Portfolio: https://www.cundomarchi.com/
+
+Message through Gumtree to start the conversation and receive a tailored quote.
 
 ### Categoría sugerida
 
@@ -22,35 +58,7 @@ Art & Collectables → Art / Paintings, según la opción exacta que muestre Gum
 
 No publicar A$1.234: es un placeholder heredado, no un precio aprobado. Si Gumtree obliga a ingresar una cifra, detenerse y decidir un mínimo comercial antes de publicar.
 
-### Ubicación
-
-Southport QLD 4215.
-
-### Descripción
-
-Looking for a wall that feels like part of your space — not just another blank surface?
-
-Cundo Marchi creates custom, hand-painted murals and artwork for:
-
-- homes, patios and garages
-- cafés, restaurants, bars and shops
-- hotels, offices and gyms
-- public walls and community spaces
-
-Every project is developed around your space, story and audience. The final quote depends on the wall size, surface, design detail, preparation, access and location.
-
-Currently taking enquiries from the Gold Coast, Noosa and Sunshine Coast areas.
-
-To discuss your wall, send:
-
-1. your suburb or project location
-2. approximate wall dimensions
-3. a clear photo of the wall
-4. the idea, style or feeling you want to create
-
-Portfolio: https://www.cundomarchi.com/
-
-Message through Gumtree to start the conversation and receive a tailored quote.
+La descripción y la ubicación cambian según el aviso. No conviene mezclar Gold Coast y Sunshine Coast en el mismo título porque reduce la relevancia local y hace más difícil medir qué zona responde.
 
 ## Orden de fotos
 
@@ -76,7 +84,8 @@ No dar una cifra cerrada sin revisar superficie, acceso, preparación y compleji
 
 - [ ] Confirmar que el título aparece completo y sin caracteres rotos.
 - [ ] Elegir la categoría de arte más cercana; no dejar `Custom Art Work` como título.
-- [ ] Mantener Southport QLD 4215 como ubicación si sigue siendo la ubicación pública elegida.
+- [ ] Usar Gold Coast como ubicación del primer aviso.
+- [ ] Usar Sunshine Coast como ubicación del segundo aviso.
 - [ ] Seleccionar `Contact for quote` o equivalente; no usar A$1.234.
 - [ ] Subir las cinco fotos en el orden indicado.
 - [ ] Revisar la descripción en la vista previa, especialmente el enlace del portfolio.

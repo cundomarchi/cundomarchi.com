@@ -198,3 +198,22 @@ Ajuste solicitado: espacio inseparable en «Cundo Marchi» del texto inicial, in
 ### Encuadre elegido por Facundo en preview interactivo — 2026-12-22
 - Aprobó “ahí está” con estado: Ballerina, contain, zoom 1.78, x 50%, y 46%. Aplicado exactamente a tarjeta de portfolio, sustituyendo cover/35%. Hover proporcional 1.8868; carrusel y galería intactos. Esta selección tiene prioridad sobre la propuesta anterior de llenar todo el ancho.
 - crops.json y CSS sincronizados, Home EN/ES CSS v193. git diff --check y parseo JSON correctos. Cambio local, pendiente publicación.
+
+## Chequeo Analytics — 2026-12-22
+- GA4 autenticado propiedad 274110266, Inicio: 15–21 diciembre, 3 usuarios activos, 8 vistas, 28 eventos, 0 eventos clave. Fuentes: 3 sesiones directas y 2 ig/social. Tiempo real: 1 usuario Australia, identidad no comprobada. Evidencia de recepción, no de cobertura total de visitas.
+- HTTP público 200 y coincidencia con local para consent.js, analytics.js, quote-submit.js y script.js. Home responde 200 pero difiere byte a byte; no se investigó diferencia en este chequeo.
+- Consentimiento en código publicado: analytics_storage denied hasta aceptación; granted si elección guardada; publicidad denied. No se inspeccionó tráfico de red/cookies en navegador durante este chequeo.
+- generate_lead se emite tras ok del API. Entrega real de correo y fiabilidad del fallback siguen sin validación integral; no se enviaron consultas de prueba. No afirmar “todo funciona” ni equiparar 0 eventos clave con 0 consultas reales.
+
+## Gumtree — intento de carga manual, 2026-12-24
+- Se abrió Gumtree en la ventana existente de Chrome con autorización expresa para preparar y publicar el aviso.
+- Se cargó el título `Custom Wall Murals and Painted Artwork in Gold Coast and Sunshine Coast` y se seleccionó la categoría sugerida `Painting & Decorating` dentro de `Services For Hire > Building & Construction`.
+- Después de avanzar al formulario, Gumtree dejó la página en blanco dentro de Chrome y no volvió a entregar los campos, aun después de esperar y recargar. No se subieron fotos, no se ingresó precio y no se publicó nada.
+- Estado real: paquete local listo, borrador externo sin publicar. Pendiente reabrir Gumtree cuando el formulario cargue correctamente y continuar desde la categoría, verificando precio y vista previa antes de pedir confirmación final.
+
+## CTA móvil y regreso desde murales — 2026-12-24
+- Corregido CSS que ocultaba Start a project bajo 640 px. En móviles de hasta 420 px ocupa una fila completa debajo de logo/idioma; también funciona en servicios Murals EN/ES. Home y esas páginas cargan CSS v194; Home script v153.
+- Carrusel de Home abre ahora el mismo visor de ficha que Portfolio. Se conserva sección, scroll y diapositiva (carrusel pausado mientras la ficha está abierta). Botón renombrado Back/Volver, sin prometer destino Portfolio.
+- Visor integrado al historial: Atrás cierra y restaura origen; Adelante reabre; cambiar idioma reemplaza la entrada del visor. Recargar con ficha abierta conserva el visor. Respuestas de cargas antiguas se descartan al cerrar/cambiar ficha.
+- Validado en navegador local: Home escritorio abre Tay y vuelve a Home a scroll 21.5; Adelante reabre; móvil Portfolio vuelve al mismo scroll 5913 desde Laos & California. EN 390 px y ES 320 px muestran CTA; ES sin overflow horizontal. ES abre Tay, recarga y vuelve a Home correctamente. CTA lleva al formulario; servicio Murals muestra CTA a 320 px. Captura /tmp/cundo-mobile-start-project.png.
+- node --check script.js y git diff --check correctos. Cambios locales, sin commit/push ni validación de producción. Se preservaron archivos de marketing y notas existentes.

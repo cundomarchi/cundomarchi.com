@@ -173,10 +173,12 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .lang-menu button:hover, .lang-menu a:hover { background: rgba(255,255,255,0.08); }
 @media (max-width: 1040px) { .nav-links { display: none; } }
 @media (max-width: 640px) {
-  .nav-cta { display: none; }
-  nav .wrap { padding: 12px 16px; }
+  .nav-cta { display: block; padding: 12px; font-size: 11px; letter-spacing: .4px; text-align: center; }
+  nav .wrap { padding: 10px 12px; gap: 10px; flex-wrap: wrap; }
+  .nav-logo { height: 30px; }
 }
 @media (max-width: 420px) {
+  nav .nav-cta { order: 3; flex-basis: 100%; }
   .lang-current { padding: 6px 8px; font-size: 11px; }
   .nav-utils { gap: 6px; }
 }

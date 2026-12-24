@@ -1023,7 +1023,9 @@ function buildCarousel() {
     slide.className = 'carousel-slide';
     slide.style.cursor = 'pointer';
     slide.setAttribute('data-mural-id', id);
-    slide.addEventListener('click', () => { window.location.href = 'mural/' + (MURAL_SLUGS[id] || '') + '.html'; });
+    slide.addEventListener('click', () => {
+      openMuralPageOverlay((lang === 'es' ? 'es/' : '') + 'mural/' + MURAL_SLUGS[id] + '.html');
+    });
     // Una sola imagen completa y centrada sobre negro.
     const img = document.createElement('img');
     img.dataset.src = cover.src;
@@ -1565,12 +1567,28 @@ document.addEventListener('click', function(e) {
 
 let muralPagePreviousOverflow = '';
 let muralPageCurrentUrl = '';
-async function openMuralPageOverlay(url) {
+let muralPageRequest = 0;
+let muralPageCarouselWasPlaying = false;
+async function openMuralPageOverlay(url, fromHistory = false) {
   const overlay = document.getElementById('muralPageOverlay');
   const content = document.getElementById('muralPageContent');
   if (!overlay || !content) return;
-  if (!overlay.classList.contains('open')) muralPagePreviousOverflow = document.body.style.overflow;
-  muralPageCurrentUrl = new URL(url, location.href).href;
+  const wasOpen = overlay.classList.contains('open');
+  if (!wasOpen) {
+    muralPagePreviousOverflow = document.body.style.overflow;
+    muralPageCarouselWasPlaying = !!carouselTimer;
+    pauseCarousel();
+    clearTimeout(carouselResumeTimeout);
+  }
+  muralPageCurrentUrl = new URL(url, document.baseURI).href;
+  const request = ++muralPageRequest;
+  if (!fromHistory) {
+    const origin = { ...(history.state || {}), scrollY: window.scrollY };
+    if (!wasOpen) history.replaceState(origin, '', location.href);
+    const state = { ...origin, muralUrl: muralPageCurrentUrl };
+    if (wasOpen) history.replaceState(state, '', location.href);
+    else history.pushState(state, '', location.href);
+  }
   content.innerHTML = '<p class="mural-page-loading">Loading…</p>';
   content.scrollTop = 0;
   overlay.classList.add('open');
@@ -1581,6 +1599,7 @@ async function openMuralPageOverlay(url) {
     const response = await fetch(muralPageCurrentUrl, { credentials: 'same-origin' });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const html = await response.text();
+    if (request !== muralPageRequest) return;
     const parsed = new DOMParser().parseFromString(html, 'text/html');
     const main = parsed.querySelector('main');
     if (!main) throw new Error('Missing mural content');
@@ -1606,7 +1625,8 @@ async function openMuralPageOverlay(url) {
       back.addEventListener('click', function(e) { e.preventDefault(); closeMuralPageOverlay(); });
     });
   } catch (e) {
-    content.innerHTML = '<div class="mural-page-error"><strong>Could not load this mural.</strong><button type="button" onclick="closeMuralPageOverlay()">Back to Portfolio</button></div>';
+    if (request !== muralPageRequest) return;
+    content.innerHTML = '<div class="mural-page-error"><strong>Could not load this mural.</strong><button type="button" onclick="closeMuralPageOverlay()">Back / Volver</button></div>';
   }
 }
 
@@ -1631,13 +1651,19 @@ function switchMuralOverlayLanguage(target) {
   openMuralPageOverlay(url.href);
 }
 
-function closeMuralPageOverlay() {
+function closeMuralPageOverlay(fromHistory = false) {
+  if (!fromHistory && history.state && history.state.muralUrl) {
+    history.back();
+    return;
+  }
   const overlay = document.getElementById('muralPageOverlay');
   const content = document.getElementById('muralPageContent');
   if (!overlay || !content) return;
+  ++muralPageRequest;
   overlay.classList.remove('open');
   overlay.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = muralPagePreviousOverflow;
+  if (muralPageCarouselWasPlaying && !editMode) resumeCarousel();
   setTimeout(() => { if (!overlay.classList.contains('open')) content.innerHTML = ''; }, 250);
 }
 
@@ -2244,7 +2270,19 @@ function restoreMuralReturnPosition() {
   window.addEventListener('load', restore, { once: true });
   setTimeout(restore, 250);
 }
-window.addEventListener('popstate', () => openPageFromUrl(true));
+window.addEventListener('popstate', event => {
+  const overlay = document.getElementById('muralPageOverlay');
+  if (event.state && event.state.muralUrl) {
+    openMuralPageOverlay(event.state.muralUrl, true);
+    return;
+  }
+  if (overlay && overlay.classList.contains('open')) {
+    closeMuralPageOverlay(true);
+    window.scrollTo(0, (event.state && event.state.scrollY) || 0);
+    return;
+  }
+  openPageFromUrl(true);
+});
 document.addEventListener('DOMContentLoaded', () => {
   // Home order: the work leads, then wall types. Bio and brands stay in their
   // dedicated sections instead of interrupting the first portfolio view.
@@ -2260,6 +2298,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   if (location.hash && location.hash !== '#quote') openPageFromUrl(true);
   restoreMuralReturnPosition();
+  if (history.state && history.state.muralUrl) openMuralPageOverlay(history.state.muralUrl, true);
   // Vista privada para revisar el encuadre de todas las portadas sin mostrar
   // herramientas de edición a quienes visitan el sitio normalmente.
   const editPreview = new URLSearchParams(location.search).get('edit');
